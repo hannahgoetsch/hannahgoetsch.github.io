@@ -8,7 +8,7 @@ date: 2026-09-03
 location: "Geneva, Switzerland"
 ---
 
-Tutorial T10 at ECCB 2026, held together with Yuxin Ning and Franz Baumdicker.
+Yuxin Ning, Hannah Götsch and Franz Baumdicker.
 
 The tutorial covers the basics of simulation-based inference with neural posterior estimation (NPE), parameter sampling and simulation in population genetics, and how NPE can be applied to infer population genetic parameters.
 
